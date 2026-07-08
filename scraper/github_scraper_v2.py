@@ -4,9 +4,7 @@ import requests
 import pandas as pd
 from dotenv import load_dotenv
 
-# ==============================
-# Load GitHub Token
-# ==============================
+
 load_dotenv()
 
 TOKEN = os.getenv("GITHUB_TOKEN")
@@ -16,9 +14,7 @@ headers = {
     "Accept": "application/vnd.github+json"
 }
 
-# ==============================
 # Languages to search
-# ==============================
 
 languages = [
     "Python",
@@ -34,10 +30,6 @@ languages = [
 ]
 
 all_repositories = []
-
-# ==============================
-# Loop through each language
-# ==============================
 
 for language in languages:
 
