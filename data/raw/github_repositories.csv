@@ -1,0 +1,101 @@
+Repository,Owner,Language,Stars,Forks,Open Issues,Watchers,Size(KB),Created At,Updated At,License,URL
+build-your-own-x,codecrafters-io,Markdown,522552,49431,519,522552,1100,2018-05-09T12:03:18Z,2026-07-05T10:45:31Z,,https://github.com/codecrafters-io/build-your-own-x
+awesome,sindresorhus,,481651,35688,90,481651,1565,2014-07-11T13:42:37Z,2026-07-05T10:42:24Z,Creative Commons Zero v1.0 Universal,https://github.com/sindresorhus/awesome
+freeCodeCamp,freeCodeCamp,TypeScript,451101,45363,222,451101,577759,2014-12-24T17:49:19Z,2026-07-05T10:44:47Z,"BSD 3-Clause ""New"" or ""Revised"" License",https://github.com/freeCodeCamp/freeCodeCamp
+public-apis,public-apis,Python,446726,49052,1501,446726,6864,2016-03-20T23:49:42Z,2026-07-05T10:48:57Z,MIT License,https://github.com/public-apis/public-apis
+free-programming-books,EbookFoundation,Python,391303,66481,76,391303,21557,2013-10-11T06:50:37Z,2026-07-05T10:39:02Z,Creative Commons Attribution 4.0 International,https://github.com/EbookFoundation/free-programming-books
+openclaw,openclaw,TypeScript,381798,80054,6982,381798,1659875,2025-11-24T10:16:47Z,2026-07-05T10:48:53Z,Other,https://github.com/openclaw/openclaw
+developer-roadmap,nilbuild,TypeScript,359340,44373,30,359340,361404,2017-03-15T13:45:52Z,2026-07-05T10:43:38Z,Other,https://github.com/nilbuild/developer-roadmap
+system-design-primer,donnemartin,Python,356177,57039,567,356177,11277,2017-02-26T16:15:28Z,2026-07-05T10:31:25Z,Other,https://github.com/donnemartin/system-design-primer
+coding-interview-university,jwasham,,355110,84100,120,355110,22700,2016-06-06T02:34:12Z,2026-07-05T10:35:55Z,Creative Commons Attribution Share Alike 4.0 International,https://github.com/jwasham/coding-interview-university
+awesome-python,vinta,Python,306407,28219,25,306407,5712,2014-06-27T21:00:06Z,2026-07-05T10:45:10Z,Other,https://github.com/vinta/awesome-python
+awesome-selfhosted,awesome-selfhosted,,302944,14126,0,302944,16978,2015-06-01T02:33:17Z,2026-07-05T10:42:21Z,Other,https://github.com/awesome-selfhosted/awesome-selfhosted
+996.ICU,996icu,,276360,20807,16697,276360,189351,2019-03-26T07:31:14Z,2026-07-05T10:44:44Z,Other,https://github.com/996icu/996.ICU
+project-based-learning,practical-tutorials,Python,272109,35137,280,272109,455,2017-04-12T05:07:46Z,2026-07-05T10:49:42Z,MIT License,https://github.com/practical-tutorials/project-based-learning
+superpowers,obra,Shell,246534,21866,322,246534,3627,2025-10-09T19:45:18Z,2026-07-05T10:49:19Z,MIT License,https://github.com/obra/superpowers
+react,react,JavaScript,246247,51203,1256,246247,1009820,2013-05-24T16:15:54Z,2026-07-05T10:27:24Z,MIT License,https://github.com/react/react
+linux,torvalds,C,238402,63121,3,238402,6315409,2011-09-04T22:48:12Z,2026-07-05T10:48:43Z,Other,https://github.com/torvalds/linux
+the-book-of-secret-knowledge,trimstray,,231735,13837,157,231735,1748,2018-06-23T10:43:14Z,2026-07-05T10:42:19Z,MIT License,https://github.com/trimstray/the-book-of-secret-knowledge
+ECC,affaan-m,JavaScript,226174,34598,56,226174,38331,2026-01-18T00:51:51Z,2026-07-05T10:48:10Z,MIT License,https://github.com/affaan-m/ECC
+Python,TheAlgorithms,Python,222428,50820,997,222428,16572,2016-07-16T09:44:01Z,2026-07-05T08:11:42Z,MIT License,https://github.com/TheAlgorithms/Python
+vue,vuejs,TypeScript,210004,33766,635,210004,32152,2013-07-29T03:24:51Z,2026-07-05T10:27:46Z,MIT License,https://github.com/vuejs/vue
+hermes-agent,NousResearch,Python,209412,38229,25821,209412,463256,2025-07-22T22:22:28Z,2026-07-05T10:48:18Z,MIT License,https://github.com/NousResearch/hermes-agent
+computer-science,ossu,HTML,205690,25538,23,205690,1784,2014-05-04T00:18:39Z,2026-07-05T10:30:31Z,MIT License,https://github.com/ossu/computer-science
+javascript-algorithms,trekhleb,JavaScript,196189,31055,402,196189,14956,2018-03-24T07:47:04Z,2026-07-05T10:49:19Z,MIT License,https://github.com/trekhleb/javascript-algorithms
+tensorflow,tensorflow,C++,196046,75291,2637,196046,1341920,2015-11-07T01:19:20Z,2026-07-05T10:48:13Z,Apache License 2.0,https://github.com/tensorflow/tensorflow
+n8n,n8n-io,TypeScript,195247,59072,1458,195247,516878,2019-06-22T09:24:21Z,2026-07-05T10:22:19Z,Other,https://github.com/n8n-io/n8n
+claw-code,ultraworkers,Rust,194571,109827,22,194571,25104,2026-03-31T08:58:08Z,2026-07-05T10:47:56Z,MIT License,https://github.com/ultraworkers/claw-code
+ohmyzsh,ohmyzsh,Shell,188365,26383,572,188365,13638,2009-08-28T18:15:37Z,2026-07-05T10:44:53Z,MIT License,https://github.com/ohmyzsh/ohmyzsh
+andrej-karpathy-skills,multica-ai,,187780,19271,122,187780,20,2026-01-27T03:53:13Z,2026-07-05T10:48:08Z,,https://github.com/multica-ai/andrej-karpathy-skills
+vscode,microsoft,TypeScript,187053,40905,18994,187053,1312256,2015-09-03T20:23:38Z,2026-07-05T10:45:30Z,MIT License,https://github.com/microsoft/vscode
+AutoGPT,Significant-Gravitas,Python,185369,46119,467,185369,624568,2023-03-16T09:21:07Z,2026-07-05T10:29:05Z,Other,https://github.com/Significant-Gravitas/AutoGPT
+CS-Notes,CyC2018,,184668,50871,195,184668,116179,2018-02-13T14:56:24Z,2026-07-05T09:51:31Z,,https://github.com/CyC2018/CS-Notes
+You-Dont-Know-JS,getify,,184574,33499,2,184574,15241,2013-11-16T02:37:24Z,2026-07-05T10:17:51Z,Other,https://github.com/getify/You-Dont-Know-JS
+Python-100-Days,jackfrued,Jupyter Notebook,183909,55682,701,183909,401142,2018-03-01T16:05:52Z,2026-07-05T09:59:49Z,,https://github.com/jackfrued/Python-100-Days
+FreeDomain,DigitalPlatDev,HTML,183027,3785,36,183027,972,2024-05-30T13:23:00Z,2026-07-05T10:45:32Z,GNU Affero General Public License v3.0,https://github.com/DigitalPlatDev/FreeDomain
+opencode,anomalyco,TypeScript,182483,22587,4906,182483,323867,2025-04-30T20:08:00Z,2026-07-05T10:47:01Z,MIT License,https://github.com/anomalyco/opencode
+Microsoft-Activation-Scripts,massgravel,Batchfile,181866,17447,2,181866,13289,2020-01-12T23:03:34Z,2026-07-05T10:45:38Z,GNU General Public License v3.0,https://github.com/massgravel/Microsoft-Activation-Scripts
+flutter,flutter,Dart,177628,30595,12895,177628,451601,2015-03-06T22:54:58Z,2026-07-05T10:08:40Z,"BSD 3-Clause ""New"" or ""Revised"" License",https://github.com/flutter/flutter
+awesome-go,avelino,Go,177212,13388,187,177212,11761,2014-07-06T13:42:15Z,2026-07-05T10:49:40Z,MIT License,https://github.com/avelino/awesome-go
+ollama,ollama,Go,175501,16844,3397,175501,89470,2023-06-26T19:39:32Z,2026-07-05T10:41:48Z,MIT License,https://github.com/ollama/ollama
+yt-dlp,yt-dlp,Python,175287,14813,2494,175287,61473,2020-10-26T04:22:55Z,2026-07-05T10:48:40Z,The Unlicense,https://github.com/yt-dlp/yt-dlp
+gitignore,github,,174721,82365,72,174721,3137,2010-11-08T20:17:14Z,2026-07-05T10:30:29Z,Creative Commons Zero v1.0 Universal,https://github.com/github/gitignore
+bootstrap,twbs,MDX,174422,78759,270,174422,301265,2011-07-29T21:19:00Z,2026-07-05T10:33:21Z,MIT License,https://github.com/twbs/bootstrap
+prompts.chat,f,HTML,164745,21313,59,164745,425008,2022-12-05T13:54:13Z,2026-07-05T10:41:08Z,Other,https://github.com/f/prompts.chat
+HelloGitHub,521xueweihan,Python,163994,12282,488,163994,9207,2016-05-04T06:24:11Z,2026-07-05T10:48:23Z,,https://github.com/521xueweihan/HelloGitHub
+stable-diffusion-webui,AUTOMATIC1111,Python,163991,30377,2494,163991,36552,2022-08-22T14:05:26Z,2026-07-05T10:30:38Z,GNU Affero General Public License v3.0,https://github.com/AUTOMATIC1111/stable-diffusion-webui
+markitdown,microsoft,Python,163052,11541,830,163052,4286,2024-11-13T19:56:40Z,2026-07-05T10:40:34Z,MIT License,https://github.com/microsoft/markitdown
+transformers,huggingface,Python,162258,33761,2483,162258,514077,2018-10-29T13:56:00Z,2026-07-05T10:37:57Z,Apache License 2.0,https://github.com/huggingface/transformers
+the-art-of-command-line,jlevy,,161513,14828,256,161513,2772,2015-05-20T15:11:03Z,2026-07-05T09:35:10Z,,https://github.com/jlevy/the-art-of-command-line
+skills,anthropics,Python,158315,18666,1008,158315,4030,2025-09-22T15:53:31Z,2026-07-05T10:35:48Z,,https://github.com/anthropics/skills
+skills,mattpocock,Shell,157004,13505,120,157004,520,2026-02-03T11:15:53Z,2026-07-05T10:49:11Z,MIT License,https://github.com/mattpocock/skills
+JavaGuide,Snailclimb,JavaScript,156801,46161,59,156801,183376,2018-05-07T13:27:00Z,2026-07-05T10:47:20Z,Apache License 2.0,https://github.com/Snailclimb/JavaGuide
+langflow,langflow-ai,Python,151166,9434,978,151166,1393889,2023-02-08T22:28:03Z,2026-07-05T10:49:13Z,MIT License,https://github.com/langflow-ai/langflow
+javascript,airbnb,JavaScript,148081,26652,163,148081,3738,2012-11-01T23:13:50Z,2026-07-05T09:41:11Z,MIT License,https://github.com/airbnb/javascript
+dify,langgenius,TypeScript,147733,23260,882,147733,411275,2023-04-12T07:40:24Z,2026-07-05T10:49:28Z,Other,https://github.com/langgenius/dify
+scrcpy,Genymobile,C,145099,13389,2848,145099,8712,2017-11-21T18:00:27Z,2026-07-05T10:47:10Z,Apache License 2.0,https://github.com/Genymobile/scrcpy
+firecrawl,firecrawl,TypeScript,144724,8328,387,144724,94370,2024-04-15T21:02:29Z,2026-07-05T10:48:30Z,GNU Affero General Public License v3.0,https://github.com/firecrawl/firecrawl
+open-webui,open-webui,Python,144253,20841,306,144253,388467,2023-10-06T22:08:27Z,2026-07-05T10:37:44Z,Other,https://github.com/open-webui/open-webui
+system-prompts-and-models-of-ai-tools,x1xhlol,,141539,34781,154,141539,1468,2025-03-05T16:38:29Z,2026-07-05T10:19:25Z,GNU General Public License v3.0,https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools
+langchain,langchain-ai,Python,140964,23412,416,140964,581849,2022-10-17T02:58:36Z,2026-07-05T10:49:31Z,MIT License,https://github.com/langchain-ai/langchain
+tech-interview-handbook,yangshun,TypeScript,140663,16667,46,140663,33749,2016-07-05T05:00:48Z,2026-07-05T10:08:02Z,MIT License,https://github.com/yangshun/tech-interview-handbook
+youtube-dl,ytdl-org,Python,140640,10677,4128,140640,65510,2010-10-31T14:35:07Z,2026-07-05T09:20:06Z,The Unlicense,https://github.com/ytdl-org/youtube-dl
+next.js,vercel,JavaScript,140335,31309,4169,140335,2502614,2016-10-05T23:32:51Z,2026-07-05T10:31:33Z,MIT License,https://github.com/vercel/next.js
+claude-code,anthropics,Python,136133,21898,9692,136133,29154,2025-02-22T17:41:21Z,2026-07-05T10:48:38Z,,https://github.com/anthropics/claude-code
+PowerToys,microsoft,C,136025,8202,7358,136025,510406,2019-05-01T17:44:02Z,2026-07-05T10:28:35Z,MIT License,https://github.com/microsoft/PowerToys
+go,golang,Go,135033,19116,10180,135033,443542,2014-08-19T04:33:40Z,2026-07-05T10:32:46Z,"BSD 3-Clause ""New"" or ""Revised"" License",https://github.com/golang/go
+fucking-algorithm,labuladong,Markdown,134683,23612,3,134683,126234,2020-02-19T09:01:23Z,2026-07-05T08:48:45Z,,https://github.com/labuladong/fucking-algorithm
+iptv,iptv-org,TypeScript,130469,7245,31,130469,1289529,2018-11-14T22:00:57Z,2026-07-05T10:42:22Z,The Unlicense,https://github.com/iptv-org/iptv
+clash-verge-rev,clash-verge-rev,TypeScript,129677,9399,425,129677,76581,2023-11-21T18:24:03Z,2026-07-05T10:33:16Z,GNU General Public License v3.0,https://github.com/clash-verge-rev/clash-verge-rev
+free-for-dev,ripienaar,HTML,128403,13403,12,128403,10295,2015-03-18T21:06:26Z,2026-07-05T10:46:19Z,,https://github.com/ripienaar/free-for-dev
+30-seconds-of-code,Chalarangelo,JavaScript,128280,12486,0,128280,742556,2017-11-29T17:35:03Z,2026-07-05T10:09:17Z,Creative Commons Attribution 4.0 International,https://github.com/Chalarangelo/30-seconds-of-code
+hello-algo,krahets,Java,128151,15260,39,128151,464747,2022-11-04T11:08:34Z,2026-07-05T10:44:26Z,Other,https://github.com/krahets/hello-algo
+agency-agents,msitarzewski,Shell,127233,20657,97,127233,3671,2025-10-13T12:12:29Z,2026-07-05T10:49:16Z,MIT License,https://github.com/msitarzewski/agency-agents
+excalidraw,excalidraw,TypeScript,126806,14267,3192,126806,101775,2020-01-02T01:04:43Z,2026-07-05T10:29:40Z,MIT License,https://github.com/excalidraw/excalidraw
+react-native,react,C++,126152,25178,1030,126152,973545,2015-01-09T18:10:16Z,2026-07-05T10:32:56Z,MIT License,https://github.com/react/react-native
+kubernetes,kubernetes,Go,123434,43452,2682,123434,1486292,2014-06-06T22:56:04Z,2026-07-05T10:16:36Z,Apache License 2.0,https://github.com/kubernetes/kubernetes
+electron,electron,C++,121894,17289,890,121894,209064,2013-04-12T01:47:36Z,2026-07-05T10:32:58Z,MIT License,https://github.com/electron/electron
+gstack,garrytan,TypeScript,119541,17832,776,119541,111499,2026-03-11T21:22:45Z,2026-07-05T10:45:26Z,MIT License,https://github.com/garrytan/gstack
+ComfyUI,Comfy-Org,Python,119459,14019,4223,119459,91755,2023-01-17T03:15:56Z,2026-07-05T10:47:35Z,GNU General Public License v3.0,https://github.com/Comfy-Org/ComfyUI
+llama.cpp,ggml-org,C++,119312,20238,1829,119312,414333,2023-03-10T18:58:00Z,2026-07-05T10:39:15Z,MIT License,https://github.com/ggml-org/llama.cpp
+ui,shadcn-ui,TypeScript,118118,9250,2089,118118,67089,2023-01-04T12:43:27Z,2026-07-05T10:47:47Z,MIT License,https://github.com/shadcn-ui/ui
+node,nodejs,JavaScript,118066,35920,2330,118066,1507694,2014-11-26T19:57:11Z,2026-07-05T10:33:36Z,Other,https://github.com/nodejs/node
+spec-kit,github,Python,118063,10444,392,118063,11049,2025-08-21T22:54:31Z,2026-07-05T10:39:19Z,MIT License,https://github.com/github/spec-kit
+rustdesk,rustdesk,Rust,117647,17841,116,117647,72568,2020-09-28T15:36:08Z,2026-07-05T10:49:37Z,GNU Affero General Public License v3.0,https://github.com/rustdesk/rustdesk
+free-programming-books-zh_CN,justjavac,,117267,28213,33,117267,1059,2013-11-04T01:59:19Z,2026-07-05T07:41:18Z,GNU General Public License v3.0,https://github.com/justjavac/free-programming-books-zh_CN
+awesome-llm-apps,Shubhamsaboo,Python,116476,17323,7,116476,209258,2024-04-29T05:30:25Z,2026-07-05T10:37:42Z,Apache License 2.0,https://github.com/Shubhamsaboo/awesome-llm-apps
+Awesome-Hacking,Hack-with-Github,,115627,10484,41,115627,1334,2016-03-30T15:47:10Z,2026-07-05T10:49:08Z,Creative Commons Zero v1.0 Universal,https://github.com/Hack-with-Github/Awesome-Hacking
+rust,rust-lang,Rust,114334,15156,12637,114334,931382,2010-06-16T20:39:03Z,2026-07-05T10:33:41Z,Apache License 2.0,https://github.com/rust-lang/rust
+godot,godotengine,C++,113636,25880,18462,113636,1859499,2014-01-04T16:05:36Z,2026-07-05T10:09:00Z,MIT License,https://github.com/godotengine/godot
+three.js,mrdoob,JavaScript,113522,36427,406,113522,1633806,2010-03-23T18:58:01Z,2026-07-05T09:58:02Z,MIT License,https://github.com/mrdoob/three.js
+cc-switch,farion1231,Rust,113359,7543,1730,113359,60493,2025-08-04T14:16:16Z,2026-07-05T10:49:01Z,MIT License,https://github.com/farion1231/cc-switch
+d3,d3,Shell,113171,22709,20,113171,59348,2010-09-27T17:22:42Z,2026-07-05T09:58:54Z,ISC License,https://github.com/d3/d3
+generative-ai-for-beginners,microsoft,Jupyter Notebook,112661,60502,1,112661,6597522,2023-06-19T16:28:59Z,2026-07-05T10:44:02Z,MIT License,https://github.com/microsoft/generative-ai-for-beginners
+v2rayN,2dust,C#,110598,15482,10,110598,48518,2019-07-30T03:47:24Z,2026-07-05T10:48:55Z,GNU General Public License v3.0,https://github.com/2dust/v2rayN
+TypeScript,microsoft,TypeScript,109471,13462,5056,109471,2960528,2014-06-17T15:28:39Z,2026-07-05T10:09:56Z,Apache License 2.0,https://github.com/microsoft/TypeScript
+axios,axios,JavaScript,109106,11744,73,109106,27544,2014-08-18T22:30:27Z,2026-07-05T10:33:50Z,MIT License,https://github.com/axios/axios
+tauri,tauri-apps,Rust,108671,3753,1434,108671,105421,2019-07-13T09:09:37Z,2026-07-05T09:53:52Z,Apache License 2.0,https://github.com/tauri-apps/tauri
+frp,fatedier,Go,107782,15103,48,107782,32206,2015-12-21T15:24:59Z,2026-07-05T09:36:02Z,Apache License 2.0,https://github.com/fatedier/frp
+papers-we-love,papers-we-love,Shell,107585,6388,2,107585,230846,2013-12-15T14:31:41Z,2026-07-05T09:17:18Z,,https://github.com/papers-we-love/papers-we-love
+deno,denoland,Rust,107472,6116,1330,107472,240417,2018-05-15T01:34:26Z,2026-07-05T10:09:59Z,MIT License,https://github.com/denoland/deno
+awesome-mac,jaywcjlove,Swift,106727,7983,416,106727,43742,2016-07-17T15:33:47Z,2026-07-05T10:22:59Z,Creative Commons Zero v1.0 Universal,https://github.com/jaywcjlove/awesome-mac

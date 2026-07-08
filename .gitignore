@@ -1,0 +1,6 @@
+.env
+.ipynb_checkpoints/
+.vscode/
+*.temp
+Thumbs.db
+.DS_Store
