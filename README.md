@@ -160,7 +160,7 @@ The project follows a **Star Schema** to improve analytical performance.
 
 ## 🏠 Executive Overview
 
-![Home Dashboard](Dashboard%20Screenshots/Home.png)
+![Home Dashboard](Dashboard%20Screenshots/Home%20Page.png)
 
 ---
 
