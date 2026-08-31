@@ -1,4 +1,4 @@
-# 📊 GitHub Analytics Dashboard
+# 📊 GitHub Data Analytics 
 
 A complete end-to-end **Data Analytics Project** that collects GitHub repository data using the GitHub REST API, performs ETL and data transformation, stores the data in SQL Server using a Star Schema, and visualizes key insights through an interactive Power BI dashboard.
 
